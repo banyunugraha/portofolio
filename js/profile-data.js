@@ -22,13 +22,11 @@ window.PORTFOLIO_DATA = {
   contact: {
     email: "banyunugraha78@gmail.com",
     phone: "+62 858-9487-3110",
-    whatsapp: "https://wa.me/6281234567890",
+    whatsapp: "https://wa.me/6285894873110",
     location: "Jakarta Pusat, Indonesia",
     socials: [
-      { name: "GitHub", url: "https://github.com/username", icon: "github" },
-      { name: "LinkedIn", url: "https://linkedin.com/in/username", icon: "linkedin" },
-      { name: "Instagram", url: "https://instagram.com/username", icon: "instagram" },
-      { name: "Dribbble", url: "https://dribbble.com/username", icon: "globe" },
+      { name: "GitHub", url: "https://github.com/banyunugraha", icon: "github" },
+      { name: "Instagram", url: "https://instagram.com/banyuu_n", icon: "instagram" },
     ],
   },
 
